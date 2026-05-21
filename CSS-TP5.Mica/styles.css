@@ -1,0 +1,203 @@
+:root{
+    --fuente:serif;
+    --color-fondo:pink;
+    --color-texto:black;
+    --color-primario:rgb(255, 192, 203);
+    --color-secundario:rgb(143, 58, 72);
+    --color-tercero:rgb(255, 255, 255);
+    --pink:rgb(107, 43, 55);
+   
+   
+
+}
+body{
+    font-family: var(--fuente);
+ color: var(--color-texto);
+ background-color: var(--color-fondo);
+ font-size: 16px;
+ line-height: 1.6;
+}
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-secundario);
+ margin-bottom: 12px;
+}
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+a {
+ color: var(--color-tercero);
+ text-decoration: none;
+}
+header {
+ background-color: var(--color-secundario);
+ color: white;
+ padding: 24px 32px;
+ text-align: center;
+}
+header h1 {
+ color: white;
+ margin-bottom: 12px;
+}
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 1px;
+}
+nav a:hover {
+ color: rgb(0, 0, 0);
+ border-bottom: 2px solid rgb(0, 0, 0);
+}
+main {
+ max-width: 800px;
+ margin: 0 auto;
+ padding: 1px 1px;
+}
+section {
+ margin-bottom: 7px;
+}
+article {
+ border: 1px solid var(--color-claro);
+ border-radius: 8px;
+
+ 
+}
+ 
+footer {
+ background-color: var(--color-texto);
+ color: white;
+ text-align: center;
+ padding: 20px;
+ font-size: 0.875rem;
+}
+ul {
+ list-style: none;
+}
+li {
+ padding: 8px 0;
+ border-bottom: 1px solid var(--color-claro);
+}
+
+/* ===== TRANSICIONES ===== */
+a {
+ transition: color 0.3s;
+}
+
+article:hover {
+ color: rgb(197, 119, 187);
+ border-bottom: 2px solid white;
+ transform: scale(1.08);
+}
+
+li::before {
+ content: "🌷";
+}
+
+nav:active {
+  transform: scale(0.94);
+  background: var(--cyan);
+}
+
+p::selection {
+  background: var(--purple);
+  color:       #d889b7;
+}
+h1::selection {
+  background: var(--purple);
+  color:       #d889b7;
+}
+h2::selection {
+  background: var(--purple);
+  color:       #d889b7;
+}
+h3::selection {
+  background: var(--purple);
+  color:       #d889b7;
+}
+article::selection {
+  background: var(--purple);
+  color:       #d889b7;
+}
+section::selection {
+  background: var(--purple);
+  color:       #d889c7;
+}
+
+#PelisqueviconShai li::before {
+ content: "🦋";
+}
+#habilidades li:first-child { color: var(--pink); }
+
+#logros{
+  width: 500px;
+  height: 900px;
+}
+
+#logros img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+#sobre-mi img{
+  width: 200px;
+  height: 200px;
+  border: 5px solid rgb(107,43,55);
+  border-radius: 130px;
+}
+
+
+img:hover{
+  filter: grayscale(100%);
+  transition: 0.3s;
+}
+  blockquote{
+     border-left: 4px solid rgb(199, 123, 182);
+    padding-left: 10px;
+    background-color: #d889b7;
+    font-style:italic
+  
+  }
+
+  span{
+    color: rgb(255, 192, 203);
+     font-style:italic
+  }
+  h1 {
+    color: white;
+    text-shadow:
+        0 0 5px rgb(201, 98, 137),
+        0 0 10px rgb(180, 85, 148),
+        0 0 20px #f0f,
+        0 0 40px #0f0;
+}
+
+.gif {
+    height: 500px;
+   height: 300px;
+
+    background-image: url("giphy.gif");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+    
+.caja {
+    border: 4px dotted rgb(192, 116, 176);
+    border-radius: 10px;
+    padding:10px;
+
+    transition: 0.3s;
+}
+
+.caja:hover {
+    border-color: rgb(163, 79, 155);
+}
